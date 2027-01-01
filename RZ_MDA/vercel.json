@@ -1,4 +1,0 @@
-{
-  "installCommand": "npm ci --ignore-scripts",
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
-}
